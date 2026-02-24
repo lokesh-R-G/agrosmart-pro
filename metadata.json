@@ -1,0 +1,7 @@
+{
+  "name": "AgroSmart Pro - IoT Irrigation System",
+  "description": "A comprehensive smart irrigation management dashboard featuring real-time weather integration, ML-based decision trees for water management, and polynomial regression for usage trend analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
